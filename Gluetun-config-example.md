@@ -58,8 +58,4 @@ services:
       - autoheal=true
     volumes:
       - ./data:/etc/wireguard
-
-networks:
-  proxy:
-    external: true
 ```
