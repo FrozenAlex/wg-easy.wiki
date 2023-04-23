@@ -58,4 +58,12 @@ services:
       - autoheal=true
     volumes:
       - ./data:/etc/wireguard
+
+  # Used to automatically restart unhealthy containers
+  autoheal:
+    image: willfarrell/autoheal
+    container_name: autoheal
+    restart: always
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
 ```
